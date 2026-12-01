@@ -9,7 +9,7 @@ import org.springframework.validation.annotation.Validated
 @Validated
 @ConfigurationProperties("spring.datasource")
 class DatabaseProperties(
-	@field:NotBlank @field:Pattern(regexp = "jdbc:postgresql://[^\$]+", message = "must be a jdbc:postgresql:// URL") val url: String = "",
+	@field:Pattern(regexp = "jdbc:postgresql://[^\$]+", message = "must be a jdbc:postgresql:// URL") val url: String = "",
 	@field:NotBlank val username: String = "",
 	@field:NotBlank val password: String = "",
 )
