@@ -1,0 +1,8 @@
+# Local development: defaults match compose.yaml; exported variables or a local .env override them
+spring:
+  config:
+    import: optional:file:.env[.properties]
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/base}
+    username: ${SPRING_DATASOURCE_USERNAME:base}
+    password: ${SPRING_DATASOURCE_PASSWORD:base}

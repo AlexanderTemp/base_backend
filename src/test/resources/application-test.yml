@@ -1,0 +1,6 @@
+# Placeholder values that satisfy DatabaseProperties; Testcontainers @ServiceConnection supplies the real connection
+spring:
+  datasource:
+    url: jdbc:postgresql://testcontainers/base
+    username: test
+    password: test

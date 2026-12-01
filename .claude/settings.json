@@ -1,0 +1,17 @@
+{
+  "enabledPlugins": {
+    "spring-boot-template@piomin": true
+  },
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "printf %s '{\"hookSpecificOutput\": {\"hookEventName\": \"UserPromptSubmit\", \"additionalContext\": \"Project rule: the spring-boot-template plugin is the expert. Delegate GOALS, not designs: give its agents the problem and constraints (CLAUDE.md), let them decide the solution from their skills (conventions first), and have them report which skill drove each choice. Implementation: spring-boot-template:spring-boot-engineer; review: spring-boot-template:code-reviewer (security-engineer, docker-expert, devops-engineer when relevant). Present the plugin recommendations to the user; report which skills and agents were used. CLAUDE.md overrides win.\"}}'"
+          }
+        ]
+      }
+    ]
+  }
+}
